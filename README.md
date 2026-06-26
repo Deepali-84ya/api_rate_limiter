@@ -1,2 +1,17 @@
-# api_rate_limiter
-API Rate Limiter is a backend security project developed using Node.js and Express.js. The project demonstrates how to protect REST APIs from excessive requests by implementing rate limiting middleware. It limits the number of requests a client can make within a specified time window, helping prevent abuse, and unnecessary server load.
+# API Rate Limiter
+
+Express API demonstrating rate limiting using express-rate-limit.
+
+## Features
+- 5 requests per 15 minutes
+- Middleware-based security
+- Custom error response
+
+## Run
+npm install
+npm start
+
+## Difficulty Faced
+- Understanding Express middleware
+- Configuring rate limiting
+- Testing API limits
